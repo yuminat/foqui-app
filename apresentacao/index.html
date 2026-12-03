@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foqui · App para a banca</title>
+<style>
+  :root{--verde:#05594c;--rosa:#f3a0b2;--creme:#ffe8c7;--grafite:#272526}
+  *{box-sizing:border-box;margin:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--verde);color:var(--creme);min-height:100vh;display:flex;justify-content:center;padding:28px 18px 40px}
+  main{width:100%;max-width:440px;display:flex;flex-direction:column;gap:18px}
+  .tag{align-self:flex-start;background:var(--rosa);color:var(--verde);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:6px 14px;border-radius:99px}
+  h1{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:34px;line-height:1.1}
+  p{font-size:16px;line-height:1.5;opacity:.92}
+  video{width:100%;border-radius:22px;background:#000;border:3px solid var(--creme)}
+  a.btn{display:block;text-align:center;background:var(--rosa);color:var(--verde);font-weight:700;font-size:17px;padding:16px;border-radius:99px;text-decoration:none}
+  small{font-size:13px;opacity:.75;line-height:1.5}
+</style>
+</head>
+<body>
+<main>
+  <span class="tag">TCC · Agência Ipser</span>
+  <h1>Foqui: protótipo do aplicativo web</h1>
+  <p>Vídeo de 1 minuto navegando pelo protótipo: início, cardápio, novidades, montador de sanduíche, jogo e perfil.</p>
+  <video src="video-app.mp4" poster="capa.jpg" controls playsinline preload="metadata"></video>
+  <a class="btn" href="../">Abrir o protótipo navegável</a>
+  <small>Protótipo de alta fidelidade desenvolvido pela Agência Ipser para a Foqui Sanduíches. É uma simulação: o desenvolvimento seria contratado pela marca.</small>
+</main>
+</body>
+</html>
